@@ -103,7 +103,7 @@ plt.axis('off')
 
 
 * Canny Edge Detector
-  <img width="306" height="410" alt="7e1714e8-5297-4d05-ada9-a2bb1d2e5998" src="https://github.com/user-attachments/assets/6f121d08-5563-450e-bd1d-293f16c39111" />
+<img width="306" height="410" alt="7e1714e8-5297-4d05-ada9-a2bb1d2e5998" src="https://github.com/user-attachments/assets/6f121d08-5563-450e-bd1d-293f16c39111" />
 
 
 * Result of Hough Transform
